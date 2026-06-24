@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Cause:wght@100..900&family=Noto+Kufi+Arabic:wght@100..900&display=swap');
+@import "tailwindcss";
+
+*{
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+  font-family: "Cairo", sans-serif;  
+}
